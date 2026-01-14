@@ -2,7 +2,7 @@ import { Component, resource } from '@angular/core';
 import { bootstrapApplication } from '@angular/platform-browser';
 import { SchemaPath, validateAsync } from '@angular/forms/signals';
 
-export const asyncValidator = (field: SchemaPath<string>) => {
+export const asyncValValidator = (field: SchemaPath<string>) => {
   validateAsync(field, {
     params: ({ value }) => value(),
     factory: (value) =>

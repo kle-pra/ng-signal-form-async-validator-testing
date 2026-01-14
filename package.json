@@ -4,7 +4,9 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build"
+    "build": "ng build",
+    "test": "ng test --watch=false --progress=false --browsers=ChromeHeadlessCI --code-coverage"
+
   },
   "dependencies": {
     "@angular/animations": "^21.0.3",
@@ -22,6 +24,17 @@
     "@angular/build": "^21.0.2",
     "@angular/cli": "^21.0.2",
     "@angular/compiler-cli": "^21.0.3",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "jasmine-core": "~5.13.0",
+    "jasmine-spec-reporter": "~7.0.0",
+    "karma": "~6.4.4",
+    "karma-chrome-launcher": "~3.2.0",
+    "karma-coverage": "^2.2.1",
+    "karma-jasmine": "~5.1.0",
+    "karma-jasmine-html-reporter": "^2.1.0",
+    "karma-junit-reporter": "^2.0.1",
+    "karma-spec-reporter": "0.0.36",
+    "@types/jasmine": "^5.1.15",
+    "puppeteer": "^24.35.0"
   }
 }

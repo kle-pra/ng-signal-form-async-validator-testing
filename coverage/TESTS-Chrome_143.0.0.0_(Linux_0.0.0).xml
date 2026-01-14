@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<testsuite name="Chrome 143.0.0.0 (Linux 0.0.0)" package="" timestamp="2026-01-14T14:30:51" id="0" hostname="ngsignalformasyncvalidatortest-ohqj" tests="2" errors="1" failures="1" time="0.006">
+  <properties>
+    <property name="browser.fullName" value="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"/>
+  </properties>
+  <testcase name="asyncValValidator should be valid works workarund" time="0.004" classname="Chrome_143_0_0_0_(Linux_0_0_0).asyncValValidator"/>
+  <testcase name="asyncValValidator should be valid - not working" time="0.002" classname="Chrome_143_0_0_0_(Linux_0_0_0).asyncValValidator">
+    <failure type="">Expected false to be true.
+    at &lt;Jasmine&gt;
+    at https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iospec-main.spec.js:7940:29
+    at Generator.next (&lt;anonymous&gt;)
+    at https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:89:61
+    at new Promise (&lt;anonymous&gt;)
+</failure>
+  </testcase>
+  <system-out>
+    <![CDATA[Chrome 143.0.0.0 (Linux 0.0.0) ERROR: 'ERROR', Error: NG05104: The selector "app-root" did not match any elements. Find more at https://v21.angular.dev/errors/NG05104
+Error: NG05104: The selector "app-root" did not match any elements. Find more at https://v21.angular.dev/errors/NG05104
+    at DefaultDomRenderer2.selectRootElement (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.io/base/chunk-MS43R6VU.js:56492:17)
+    at locateHostElement (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.io/base/chunk-MS43R6VU.js:8556:32)
+    at ComponentFactory2.create (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.io/base/chunk-MS43R6VU.js:19544:52)
+    at https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.io/base/chunk-MS43R6VU.js:20833:44
+    at NoopNgZone.run (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.io/base/chunk-MS43R6VU.js:4856:20)
+    at _ApplicationRef.bootstrapImpl (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.io/base/chunk-MS43R6VU.js:20810:23)
+    at _ApplicationRef.bootstrap (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.io/base/chunk-MS43R6VU.js:20806:21)
+    at https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.io/base/chunk-MS43R6VU.js:22565:20
+,Chrome 143.0.0.0 (Linux 0.0.0) ERROR
+  An error was thrown in afterAll
+  Unhandled promise rejection: Error: NG05104: The selector "app-root" did not match any elements. Find more at https://v21.angular.dev/errors/NG05104
+  error properties: Object({ code: -5104 })
+      at DefaultDomRenderer2.selectRootElement (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:56492:17)
+      at locateHostElement (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:8556:32)
+      at ComponentFactory2.create (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:19544:52)
+      at https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:20833:44
+      at NoopNgZone.run (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:4856:20)
+      at _ApplicationRef.bootstrapImpl (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:20810:23)
+      at _ApplicationRef.bootstrap (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:20806:21)
+      at https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:22565:20
+  Unhandled promise rejection: Error: NG05104: The selector "app-root" did not match any elements. Find more at https://v21.angular.dev/errors/NG05104
+  error properties: Object({ code: -5104 })
+      at DefaultDomRenderer2.selectRootElement (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:56492:17)
+      at locateHostElement (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:8556:32)
+      at ComponentFactory2.create (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:19544:52)
+      at https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:20833:44
+      at NoopNgZone.run (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:4856:20)
+      at _ApplicationRef.bootstrapImpl (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:20810:23)
+      at _ApplicationRef.bootstrap (https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:20806:21)
+      at https://ngsignalformasyncvalidatortest-ohqj--9876--365214aa.local-credentialless.webcontainer.iochunk-MS43R6VU.js:22565:20
+
+]]>
+  </system-out>
+  <system-err/>
+</testsuite>
