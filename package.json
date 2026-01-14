@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
+    "start": "npm run test",
     "build": "ng build",
     "test": "ng test --watch=false --progress=false --browsers=ChromeHeadlessCI --code-coverage"
 
